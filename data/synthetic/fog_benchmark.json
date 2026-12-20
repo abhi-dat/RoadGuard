@@ -1,0 +1,44 @@
+{
+  "status": "[SIMULATED]",
+  "calibration_only": true,
+  "synthetic_only": true,
+  "real_world_calibrated": false,
+  "external_api": false,
+  "benchmark": [
+    {
+      "synthetic_fog_strength": 0.0,
+      "haze_score": 0.28800598572902314,
+      "visibility_bucket": "light fog",
+      "visibility_min_m": 500,
+      "visibility_max_m": 1000
+    },
+    {
+      "synthetic_fog_strength": 0.25,
+      "haze_score": 0.4663575272500854,
+      "visibility_bucket": "moderate fog",
+      "visibility_min_m": 200,
+      "visibility_max_m": 500
+    },
+    {
+      "synthetic_fog_strength": 0.5,
+      "haze_score": 0.640825155592259,
+      "visibility_bucket": "dense fog",
+      "visibility_min_m": 50,
+      "visibility_max_m": 200
+    },
+    {
+      "synthetic_fog_strength": 0.75,
+      "haze_score": 0.8130799178434229,
+      "visibility_bucket": "very dense fog",
+      "visibility_min_m": 0,
+      "visibility_max_m": 50
+    },
+    {
+      "synthetic_fog_strength": 1.0,
+      "haze_score": 0.9843137254901961,
+      "visibility_bucket": "very dense fog",
+      "visibility_min_m": 0,
+      "visibility_max_m": 50
+    }
+  ]
+}

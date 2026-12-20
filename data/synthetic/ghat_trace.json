@@ -1,0 +1,3505 @@
+{
+  "metadata": {
+    "bend_mu": 0.25,
+    "coordinate_system": "local Cartesian metres; not latitude/longitude",
+    "external_api": false,
+    "hairpin_radii_m": [
+      18.0,
+      22.0,
+      15.0,
+      25.0,
+      20.0,
+      17.0,
+      24.0,
+      19.0
+    ],
+    "safe_speed_model": "min(sign speed, sqrt(bend_mu * 9.81 * radius_m))",
+    "sample_spacing_max_m": 5.0,
+    "sign_speed_kmh": 60.0,
+    "status": "[SIMULATED]",
+    "synthetic": true,
+    "total_length_m": 1700.0
+  },
+  "points": [
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 0.0,
+      "x_m": 0.0,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 4.927346,
+      "x_m": 4.927346,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 9.854693,
+      "x_m": 9.854693,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 14.782039,
+      "x_m": 14.782039,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 19.709386,
+      "x_m": 19.709386,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 24.636732,
+      "x_m": 24.636732,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 29.564078,
+      "x_m": 29.564078,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 34.491425,
+      "x_m": 34.491425,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 39.418771,
+      "x_m": 39.418771,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 44.346118,
+      "x_m": 44.346118,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 49.273464,
+      "x_m": 49.273464,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 54.20081,
+      "x_m": 54.20081,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 59.128157,
+      "x_m": 59.128157,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 64.055503,
+      "x_m": 64.055503,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 68.98285,
+      "x_m": 68.98285,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 73.910196,
+      "x_m": 73.910196,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 78.837542,
+      "x_m": 78.837542,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 83.764889,
+      "x_m": 83.764889,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 88.692235,
+      "x_m": 88.692235,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 93.619582,
+      "x_m": 93.619582,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 98.546928,
+      "x_m": 98.546928,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 103.474274,
+      "x_m": 103.474274,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 108.401621,
+      "x_m": 108.401621,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 113.328967,
+      "x_m": 113.328967,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 118.256314,
+      "x_m": 118.256314,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 123.18366,
+      "x_m": 123.18366,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 128.111006,
+      "x_m": 128.111006,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 133.038353,
+      "x_m": 133.038353,
+      "y_m": 0.0
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 137.750742,
+      "x_m": 137.697096,
+      "y_m": 0.613335
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 142.463131,
+      "x_m": 142.038353,
+      "y_m": 2.411543
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 147.17552,
+      "x_m": 145.766275,
+      "y_m": 5.272078
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 151.887909,
+      "x_m": 148.62681,
+      "y_m": 9.0
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 156.600298,
+      "x_m": 150.425018,
+      "y_m": 13.341257
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 161.312687,
+      "x_m": 151.038353,
+      "y_m": 18.0
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 166.025076,
+      "x_m": 150.425018,
+      "y_m": 22.658743
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 170.737465,
+      "x_m": 148.62681,
+      "y_m": 27.0
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 175.449854,
+      "x_m": 145.766275,
+      "y_m": 30.727922
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 180.162243,
+      "x_m": 142.038353,
+      "y_m": 33.588457
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 184.874632,
+      "x_m": 137.697096,
+      "y_m": 35.386665
+    },
+    {
+      "hairpin_id": "H01",
+      "radius_m": 18.0,
+      "safe_speed_kmh": 23.919013,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 189.587021,
+      "x_m": 133.038353,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 194.514367,
+      "x_m": 128.111006,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 199.441713,
+      "x_m": 123.18366,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 204.36906,
+      "x_m": 118.256314,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 209.296406,
+      "x_m": 113.328967,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 214.223753,
+      "x_m": 108.401621,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 219.151099,
+      "x_m": 103.474274,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 224.078445,
+      "x_m": 98.546928,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 229.005792,
+      "x_m": 93.619582,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 233.933138,
+      "x_m": 88.692235,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 238.860485,
+      "x_m": 83.764889,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 243.787831,
+      "x_m": 78.837542,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 248.715177,
+      "x_m": 73.910196,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 253.642524,
+      "x_m": 68.98285,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 258.56987,
+      "x_m": 64.055503,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 263.497217,
+      "x_m": 59.128157,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 268.424563,
+      "x_m": 54.20081,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 273.351909,
+      "x_m": 49.273464,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 278.279256,
+      "x_m": 44.346118,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 283.206602,
+      "x_m": 39.418771,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 288.133949,
+      "x_m": 34.491425,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 293.061295,
+      "x_m": 29.564078,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 297.988641,
+      "x_m": 24.636732,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 302.915988,
+      "x_m": 19.709386,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 307.843334,
+      "x_m": 14.782039,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 312.770681,
+      "x_m": 9.854693,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 317.698027,
+      "x_m": 4.927346,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 322.625373,
+      "x_m": 0.0,
+      "y_m": 36.0
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 327.562162,
+      "x_m": -4.895461,
+      "y_m": 36.551586
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 332.49895,
+      "x_m": -9.545442,
+      "y_m": 38.178685
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 337.435739,
+      "x_m": -13.716776,
+      "y_m": 40.799707
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 342.372527,
+      "x_m": -17.200293,
+      "y_m": 44.283224
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 347.309316,
+      "x_m": -19.821315,
+      "y_m": 48.454558
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 352.246104,
+      "x_m": -21.448414,
+      "y_m": 53.104539
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 357.182893,
+      "x_m": -22.0,
+      "y_m": 58.0
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 362.119681,
+      "x_m": -21.448414,
+      "y_m": 62.895461
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 367.05647,
+      "x_m": -19.821315,
+      "y_m": 67.545442
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 371.993258,
+      "x_m": -17.200293,
+      "y_m": 71.716776
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 376.930046,
+      "x_m": -13.716776,
+      "y_m": 75.200293
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 381.866835,
+      "x_m": -9.545442,
+      "y_m": 77.821315
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 386.803623,
+      "x_m": -4.895461,
+      "y_m": 79.448414
+    },
+    {
+      "hairpin_id": "H02",
+      "radius_m": 22.0,
+      "safe_speed_kmh": 26.443464,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 391.740412,
+      "x_m": -0.0,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 396.667758,
+      "x_m": 4.927346,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 401.595105,
+      "x_m": 9.854693,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 406.522451,
+      "x_m": 14.782039,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 411.449797,
+      "x_m": 19.709386,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 416.377144,
+      "x_m": 24.636732,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 421.30449,
+      "x_m": 29.564078,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 426.231837,
+      "x_m": 34.491425,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 431.159183,
+      "x_m": 39.418771,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 436.086529,
+      "x_m": 44.346118,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 441.013876,
+      "x_m": 49.273464,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 445.941222,
+      "x_m": 54.20081,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 450.868569,
+      "x_m": 59.128157,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 455.795915,
+      "x_m": 64.055503,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 460.723261,
+      "x_m": 68.98285,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 465.650608,
+      "x_m": 73.910196,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 470.577954,
+      "x_m": 78.837542,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 475.505301,
+      "x_m": 83.764889,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 480.432647,
+      "x_m": 88.692235,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 485.359993,
+      "x_m": 93.619582,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 490.28734,
+      "x_m": 98.546928,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 495.214686,
+      "x_m": 103.474274,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 500.142033,
+      "x_m": 108.401621,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 505.069379,
+      "x_m": 113.328967,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 509.996725,
+      "x_m": 118.256314,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 514.924072,
+      "x_m": 123.18366,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 519.851418,
+      "x_m": 128.111006,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 524.778765,
+      "x_m": 133.038353,
+      "y_m": 80.0
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 529.491154,
+      "x_m": 137.673608,
+      "y_m": 80.734152
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 534.203543,
+      "x_m": 141.855132,
+      "y_m": 82.864745
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 538.915932,
+      "x_m": 145.173608,
+      "y_m": 86.183221
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 543.628321,
+      "x_m": 147.304201,
+      "y_m": 90.364745
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 548.34071,
+      "x_m": 148.038353,
+      "y_m": 95.0
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 553.053099,
+      "x_m": 147.304201,
+      "y_m": 99.635255
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 557.765487,
+      "x_m": 145.173608,
+      "y_m": 103.816779
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 562.477876,
+      "x_m": 141.855132,
+      "y_m": 107.135255
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 567.190265,
+      "x_m": 137.673608,
+      "y_m": 109.265848
+    },
+    {
+      "hairpin_id": "H03",
+      "radius_m": 15.0,
+      "safe_speed_kmh": 21.834972,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 571.902654,
+      "x_m": 133.038353,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 576.830001,
+      "x_m": 128.111006,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 581.757347,
+      "x_m": 123.18366,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 586.684694,
+      "x_m": 118.256314,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 591.61204,
+      "x_m": 113.328967,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 596.539386,
+      "x_m": 108.401621,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 601.466733,
+      "x_m": 103.474274,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 606.394079,
+      "x_m": 98.546928,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 611.321426,
+      "x_m": 93.619582,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 616.248772,
+      "x_m": 88.692235,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 621.176118,
+      "x_m": 83.764889,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 626.103465,
+      "x_m": 78.837542,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 631.030811,
+      "x_m": 73.910196,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 635.958158,
+      "x_m": 68.98285,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 640.885504,
+      "x_m": 64.055503,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 645.81285,
+      "x_m": 59.128157,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 650.740197,
+      "x_m": 54.20081,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 655.667543,
+      "x_m": 49.273464,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 660.59489,
+      "x_m": 44.346118,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 665.522236,
+      "x_m": 39.418771,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 670.449582,
+      "x_m": 34.491425,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 675.376929,
+      "x_m": 29.564078,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 680.304275,
+      "x_m": 24.636732,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 685.231622,
+      "x_m": 19.709386,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 690.158968,
+      "x_m": 14.782039,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 695.086314,
+      "x_m": 9.854693,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 700.013661,
+      "x_m": 4.927346,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 704.941007,
+      "x_m": 0.0,
+      "y_m": 110.0
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 709.849746,
+      "x_m": -4.877258,
+      "y_m": 110.480368
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 714.758484,
+      "x_m": -9.567086,
+      "y_m": 111.903012
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 719.667223,
+      "x_m": -13.889256,
+      "y_m": 114.21326
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 724.575961,
+      "x_m": -17.67767,
+      "y_m": 117.32233
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 729.4847,
+      "x_m": -20.78674,
+      "y_m": 121.110744
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 734.393438,
+      "x_m": -23.096988,
+      "y_m": 125.432914
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 739.302177,
+      "x_m": -24.519632,
+      "y_m": 130.122742
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 744.210915,
+      "x_m": -25.0,
+      "y_m": 135.0
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 749.119654,
+      "x_m": -24.519632,
+      "y_m": 139.877258
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 754.028392,
+      "x_m": -23.096988,
+      "y_m": 144.567086
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 758.937131,
+      "x_m": -20.78674,
+      "y_m": 148.889256
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 763.84587,
+      "x_m": -17.67767,
+      "y_m": 152.67767
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 768.754608,
+      "x_m": -13.889256,
+      "y_m": 155.78674
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 773.663347,
+      "x_m": -9.567086,
+      "y_m": 158.096988
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 778.572085,
+      "x_m": -4.877258,
+      "y_m": 159.519632
+    },
+    {
+      "hairpin_id": "H04",
+      "radius_m": 25.0,
+      "safe_speed_kmh": 28.188828,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 783.480824,
+      "x_m": 0.0,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 788.40817,
+      "x_m": 4.927346,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 793.335516,
+      "x_m": 9.854693,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 798.262863,
+      "x_m": 14.782039,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 803.190209,
+      "x_m": 19.709386,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 808.117556,
+      "x_m": 24.636732,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 813.044902,
+      "x_m": 29.564078,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 817.972248,
+      "x_m": 34.491425,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 822.899595,
+      "x_m": 39.418771,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 827.826941,
+      "x_m": 44.346118,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 832.754288,
+      "x_m": 49.273464,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 837.681634,
+      "x_m": 54.20081,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 842.60898,
+      "x_m": 59.128157,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 847.536327,
+      "x_m": 64.055503,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 852.463673,
+      "x_m": 68.98285,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 857.39102,
+      "x_m": 73.910196,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 862.318366,
+      "x_m": 78.837542,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 867.245712,
+      "x_m": 83.764889,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 872.173059,
+      "x_m": 88.692235,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 877.100405,
+      "x_m": 93.619582,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 882.027752,
+      "x_m": 98.546928,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 886.955098,
+      "x_m": 103.474274,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 891.882444,
+      "x_m": 108.401621,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 896.809791,
+      "x_m": 113.328967,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 901.737137,
+      "x_m": 118.256314,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 906.664484,
+      "x_m": 123.18366,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 911.59183,
+      "x_m": 128.111006,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 916.519176,
+      "x_m": 133.038353,
+      "y_m": 160.0
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 921.352396,
+      "x_m": 137.824666,
+      "y_m": 160.581164
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 926.185615,
+      "x_m": 142.332816,
+      "y_m": 162.290879
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 931.018835,
+      "x_m": 146.300806,
+      "y_m": 165.029785
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 935.852054,
+      "x_m": 149.49803,
+      "y_m": 168.638705
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 940.685274,
+      "x_m": 151.738678,
+      "y_m": 172.907902
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 945.518493,
+      "x_m": 152.89253,
+      "y_m": 177.589266
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 950.351713,
+      "x_m": 152.89253,
+      "y_m": 182.410734
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 955.184932,
+      "x_m": 151.738678,
+      "y_m": 187.092098
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 960.018152,
+      "x_m": 149.49803,
+      "y_m": 191.361295
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 964.851371,
+      "x_m": 146.300806,
+      "y_m": 194.970215
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 969.684591,
+      "x_m": 142.332816,
+      "y_m": 197.709121
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 974.51781,
+      "x_m": 137.824666,
+      "y_m": 199.418836
+    },
+    {
+      "hairpin_id": "H05",
+      "radius_m": 20.0,
+      "safe_speed_kmh": 25.212854,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 979.351029,
+      "x_m": 133.038353,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 984.278376,
+      "x_m": 128.111006,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 989.205722,
+      "x_m": 123.18366,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 994.133069,
+      "x_m": 118.256314,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 999.060415,
+      "x_m": 113.328967,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1003.987761,
+      "x_m": 108.401621,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1008.915108,
+      "x_m": 103.474274,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1013.842454,
+      "x_m": 98.546928,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1018.769801,
+      "x_m": 93.619582,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1023.697147,
+      "x_m": 88.692235,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1028.624493,
+      "x_m": 83.764889,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1033.55184,
+      "x_m": 78.837542,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1038.479186,
+      "x_m": 73.910196,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1043.406533,
+      "x_m": 68.98285,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1048.333879,
+      "x_m": 64.055503,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1053.261225,
+      "x_m": 59.128157,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1058.188572,
+      "x_m": 54.20081,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1063.115918,
+      "x_m": 49.273464,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1068.043265,
+      "x_m": 44.346118,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1072.970611,
+      "x_m": 39.418771,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1077.897958,
+      "x_m": 34.491425,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1082.825304,
+      "x_m": 29.564078,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1087.75265,
+      "x_m": 24.636732,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1092.679997,
+      "x_m": 19.709386,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1097.607343,
+      "x_m": 14.782039,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1102.53469,
+      "x_m": 9.854693,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1107.462036,
+      "x_m": 4.927346,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1112.389382,
+      "x_m": 0.0,
+      "y_m": 200.0
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1117.244571,
+      "x_m": -4.789453,
+      "y_m": 200.688619
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1122.09976,
+      "x_m": -9.190894,
+      "y_m": 202.69869
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1126.954948,
+      "x_m": -12.847743,
+      "y_m": 205.867368
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1131.810137,
+      "x_m": -15.463744,
+      "y_m": 209.937945
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1136.665326,
+      "x_m": -16.826965,
+      "y_m": 214.580648
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1141.520514,
+      "x_m": -16.826965,
+      "y_m": 219.419352
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1146.375703,
+      "x_m": -15.463744,
+      "y_m": 224.062055
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1151.230891,
+      "x_m": -12.847743,
+      "y_m": 228.132632
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1156.08608,
+      "x_m": -9.190894,
+      "y_m": 231.30131
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1160.941269,
+      "x_m": -4.789453,
+      "y_m": 233.311381
+    },
+    {
+      "hairpin_id": "H06",
+      "radius_m": 17.0,
+      "safe_speed_kmh": 23.245103,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1165.796457,
+      "x_m": 0.0,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1170.723804,
+      "x_m": 4.927346,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1175.65115,
+      "x_m": 9.854693,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1180.578497,
+      "x_m": 14.782039,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1185.505843,
+      "x_m": 19.709386,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1190.433189,
+      "x_m": 24.636732,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1195.360536,
+      "x_m": 29.564078,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1200.287882,
+      "x_m": 34.491425,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1205.215229,
+      "x_m": 39.418771,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1210.142575,
+      "x_m": 44.346118,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1215.069921,
+      "x_m": 49.273464,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1219.997268,
+      "x_m": 54.20081,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1224.924614,
+      "x_m": 59.128157,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1229.851961,
+      "x_m": 64.055503,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1234.779307,
+      "x_m": 68.98285,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1239.706653,
+      "x_m": 73.910196,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1244.634,
+      "x_m": 78.837542,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1249.561346,
+      "x_m": 83.764889,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1254.488693,
+      "x_m": 88.692235,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1259.416039,
+      "x_m": 93.619582,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1264.343385,
+      "x_m": 98.546928,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1269.270732,
+      "x_m": 103.474274,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1274.198078,
+      "x_m": 108.401621,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1279.125425,
+      "x_m": 113.328967,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1284.052771,
+      "x_m": 118.256314,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1288.980117,
+      "x_m": 123.18366,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1293.907464,
+      "x_m": 128.111006,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1298.83481,
+      "x_m": 133.038353,
+      "y_m": 234.0
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1303.547199,
+      "x_m": 137.720521,
+      "y_m": 234.461153
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1308.259588,
+      "x_m": 142.222755,
+      "y_m": 235.826891
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1312.971977,
+      "x_m": 146.372038,
+      "y_m": 238.044729
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1317.684366,
+      "x_m": 150.008916,
+      "y_m": 241.029437
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1322.396755,
+      "x_m": 152.993624,
+      "y_m": 244.666314
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1327.109144,
+      "x_m": 155.211462,
+      "y_m": 248.815598
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1331.821533,
+      "x_m": 156.5772,
+      "y_m": 253.317832
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1336.533922,
+      "x_m": 157.038353,
+      "y_m": 258.0
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1341.246311,
+      "x_m": 156.5772,
+      "y_m": 262.682168
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1345.9587,
+      "x_m": 155.211462,
+      "y_m": 267.184402
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1350.671089,
+      "x_m": 152.993624,
+      "y_m": 271.333686
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1355.383478,
+      "x_m": 150.008916,
+      "y_m": 274.970563
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1360.095867,
+      "x_m": 146.372038,
+      "y_m": 277.955271
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1364.808256,
+      "x_m": 142.222755,
+      "y_m": 280.173109
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1369.520645,
+      "x_m": 137.720521,
+      "y_m": 281.538847
+    },
+    {
+      "hairpin_id": "H07",
+      "radius_m": 24.0,
+      "safe_speed_kmh": 27.619298,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1374.233034,
+      "x_m": 133.038353,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1379.16038,
+      "x_m": 128.111006,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1384.087727,
+      "x_m": 123.18366,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1389.015073,
+      "x_m": 118.256314,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1393.94242,
+      "x_m": 113.328967,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1398.869766,
+      "x_m": 108.401621,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1403.797112,
+      "x_m": 103.474274,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1408.724459,
+      "x_m": 98.546928,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1413.651805,
+      "x_m": 93.619582,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1418.579152,
+      "x_m": 88.692235,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1423.506498,
+      "x_m": 83.764889,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1428.433844,
+      "x_m": 78.837542,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1433.361191,
+      "x_m": 73.910196,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1438.288537,
+      "x_m": 68.98285,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1443.215884,
+      "x_m": 64.055503,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1448.14323,
+      "x_m": 59.128157,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1453.070576,
+      "x_m": 54.20081,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1457.997923,
+      "x_m": 49.273464,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1462.925269,
+      "x_m": 44.346118,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1467.852616,
+      "x_m": 39.418771,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1472.779962,
+      "x_m": 34.491425,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1477.707308,
+      "x_m": 29.564078,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1482.634655,
+      "x_m": 24.636732,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1487.562001,
+      "x_m": 19.709386,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1492.489348,
+      "x_m": 14.782039,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1497.416694,
+      "x_m": 9.854693,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1502.34404,
+      "x_m": 4.927346,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1507.271387,
+      "x_m": 0.0,
+      "y_m": 282.0
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1512.245575,
+      "x_m": -4.917562,
+      "y_m": 282.647409
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1517.219763,
+      "x_m": -9.5,
+      "y_m": 284.545517
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1522.193952,
+      "x_m": -13.435029,
+      "y_m": 287.564971
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1527.16814,
+      "x_m": -16.454483,
+      "y_m": 291.5
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1532.142329,
+      "x_m": -18.352591,
+      "y_m": 296.082438
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1537.116517,
+      "x_m": -19.0,
+      "y_m": 301.0
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1542.090705,
+      "x_m": -18.352591,
+      "y_m": 305.917562
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1547.064894,
+      "x_m": -16.454483,
+      "y_m": 310.5
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1552.039082,
+      "x_m": -13.435029,
+      "y_m": 314.435029
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1557.01327,
+      "x_m": -9.5,
+      "y_m": 317.454483
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1561.987459,
+      "x_m": -4.917562,
+      "y_m": 319.352591
+    },
+    {
+      "hairpin_id": "H08",
+      "radius_m": 19.0,
+      "safe_speed_kmh": 24.57445,
+      "segment_type": "hairpin",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1566.961647,
+      "x_m": 0.0,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1571.888994,
+      "x_m": 4.927346,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1576.81634,
+      "x_m": 9.854693,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1581.743686,
+      "x_m": 14.782039,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1586.671033,
+      "x_m": 19.709386,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1591.598379,
+      "x_m": 24.636732,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1596.525726,
+      "x_m": 29.564078,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1601.453072,
+      "x_m": 34.491425,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1606.380418,
+      "x_m": 39.418771,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1611.307765,
+      "x_m": 44.346118,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1616.235111,
+      "x_m": 49.273464,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1621.162458,
+      "x_m": 54.20081,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1626.089804,
+      "x_m": 59.128157,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1631.01715,
+      "x_m": 64.055503,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1635.944497,
+      "x_m": 68.98285,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1640.871843,
+      "x_m": 73.910196,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1645.79919,
+      "x_m": 78.837542,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1650.726536,
+      "x_m": 83.764889,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1655.653882,
+      "x_m": 88.692235,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1660.581229,
+      "x_m": 93.619582,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1665.508575,
+      "x_m": 98.546928,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1670.435922,
+      "x_m": 103.474274,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1675.363268,
+      "x_m": 108.401621,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1680.290614,
+      "x_m": 113.328967,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1685.217961,
+      "x_m": 118.256314,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1690.145307,
+      "x_m": 123.18366,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1695.072654,
+      "x_m": 128.111006,
+      "y_m": 320.0
+    },
+    {
+      "hairpin_id": null,
+      "radius_m": null,
+      "safe_speed_kmh": 60.0,
+      "segment_type": "straight",
+      "sign_speed_kmh": 60.0,
+      "station_m": 1700.0,
+      "x_m": 133.038353,
+      "y_m": 320.0
+    }
+  ]
+}

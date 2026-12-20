@@ -1,0 +1,4 @@
+# Requires Python >=3.12 for the pinned NumPy and Streamlit wheels.
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+streamlit==1.68.0

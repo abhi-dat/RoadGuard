@@ -1,0 +1,307 @@
+{
+  "hairpin_radius_errors": [
+    {
+      "absolute_error_m": 0.0,
+      "estimated_radius_m": 18.0,
+      "fit_status": "ok",
+      "hairpin_id": "H01",
+      "target_median_error_m": 0.0,
+      "true_radius_m": 18.0
+    },
+    {
+      "absolute_error_m": 0.0,
+      "estimated_radius_m": 22.0,
+      "fit_status": "ok",
+      "hairpin_id": "H02",
+      "target_median_error_m": 0.0,
+      "true_radius_m": 22.0
+    },
+    {
+      "absolute_error_m": 1.7763568394002505e-15,
+      "estimated_radius_m": 15.000000000000002,
+      "fit_status": "ok",
+      "hairpin_id": "H03",
+      "target_median_error_m": 0.0,
+      "true_radius_m": 15.0
+    },
+    {
+      "absolute_error_m": 3.552713678800501e-15,
+      "estimated_radius_m": 24.999999999999996,
+      "fit_status": "ok",
+      "hairpin_id": "H04",
+      "target_median_error_m": 0.0,
+      "true_radius_m": 25.0
+    },
+    {
+      "absolute_error_m": 0.0,
+      "estimated_radius_m": 20.0,
+      "fit_status": "ok",
+      "hairpin_id": "H05",
+      "target_median_error_m": 0.0,
+      "true_radius_m": 20.0
+    },
+    {
+      "absolute_error_m": 0.0,
+      "estimated_radius_m": 17.0,
+      "fit_status": "ok",
+      "hairpin_id": "H06",
+      "target_median_error_m": 0.0,
+      "true_radius_m": 17.0
+    },
+    {
+      "absolute_error_m": 3.552713678800501e-15,
+      "estimated_radius_m": 23.999999999999996,
+      "fit_status": "ok",
+      "hairpin_id": "H07",
+      "target_median_error_m": 0.0,
+      "true_radius_m": 24.0
+    },
+    {
+      "absolute_error_m": 1.0658141036401503e-14,
+      "estimated_radius_m": 18.99999999999999,
+      "fit_status": "ok",
+      "hairpin_id": "H08",
+      "target_median_error_m": 0.0,
+      "true_radius_m": 19.0
+    },
+    {
+      "absolute_error_m": 0.6121390150163819,
+      "estimated_radius_m": 18.612139015016382,
+      "fit_status": "ok",
+      "hairpin_id": "H01",
+      "target_median_error_m": 1.0,
+      "true_radius_m": 18.0
+    },
+    {
+      "absolute_error_m": 0.46185209012099193,
+      "estimated_radius_m": 21.538147909879008,
+      "fit_status": "ok",
+      "hairpin_id": "H02",
+      "target_median_error_m": 1.0,
+      "true_radius_m": 22.0
+    },
+    {
+      "absolute_error_m": 0.42346470334753583,
+      "estimated_radius_m": 15.423464703347536,
+      "fit_status": "ok",
+      "hairpin_id": "H03",
+      "target_median_error_m": 1.0,
+      "true_radius_m": 15.0
+    },
+    {
+      "absolute_error_m": 0.28737027106994617,
+      "estimated_radius_m": 25.287370271069946,
+      "fit_status": "ok",
+      "hairpin_id": "H04",
+      "target_median_error_m": 1.0,
+      "true_radius_m": 25.0
+    },
+    {
+      "absolute_error_m": 0.09777800323402985,
+      "estimated_radius_m": 19.90222199676597,
+      "fit_status": "ok",
+      "hairpin_id": "H05",
+      "target_median_error_m": 1.0,
+      "true_radius_m": 20.0
+    },
+    {
+      "absolute_error_m": 0.7304830805274598,
+      "estimated_radius_m": 16.26951691947254,
+      "fit_status": "ok",
+      "hairpin_id": "H06",
+      "target_median_error_m": 1.0,
+      "true_radius_m": 17.0
+    },
+    {
+      "absolute_error_m": 0.15943048139342508,
+      "estimated_radius_m": 23.840569518606575,
+      "fit_status": "ok",
+      "hairpin_id": "H07",
+      "target_median_error_m": 1.0,
+      "true_radius_m": 24.0
+    },
+    {
+      "absolute_error_m": 0.45756147816183557,
+      "estimated_radius_m": 19.457561478161836,
+      "fit_status": "ok",
+      "hairpin_id": "H08",
+      "target_median_error_m": 1.0,
+      "true_radius_m": 19.0
+    },
+    {
+      "absolute_error_m": 0.9762849432112226,
+      "estimated_radius_m": 18.976284943211223,
+      "fit_status": "ok",
+      "hairpin_id": "H01",
+      "target_median_error_m": 2.0,
+      "true_radius_m": 18.0
+    },
+    {
+      "absolute_error_m": 0.8898404359873844,
+      "estimated_radius_m": 21.110159564012616,
+      "fit_status": "ok",
+      "hairpin_id": "H02",
+      "target_median_error_m": 2.0,
+      "true_radius_m": 22.0
+    },
+    {
+      "absolute_error_m": 0.9306968713768704,
+      "estimated_radius_m": 15.93069687137687,
+      "fit_status": "ok",
+      "hairpin_id": "H03",
+      "target_median_error_m": 2.0,
+      "true_radius_m": 15.0
+    },
+    {
+      "absolute_error_m": 0.3464438841885489,
+      "estimated_radius_m": 25.34644388418855,
+      "fit_status": "ok",
+      "hairpin_id": "H04",
+      "target_median_error_m": 2.0,
+      "true_radius_m": 25.0
+    },
+    {
+      "absolute_error_m": 0.32509556238946047,
+      "estimated_radius_m": 19.67490443761054,
+      "fit_status": "ok",
+      "hairpin_id": "H05",
+      "target_median_error_m": 2.0,
+      "true_radius_m": 20.0
+    },
+    {
+      "absolute_error_m": 1.3641051992445767,
+      "estimated_radius_m": 15.635894800755423,
+      "fit_status": "ok",
+      "hairpin_id": "H06",
+      "target_median_error_m": 2.0,
+      "true_radius_m": 17.0
+    },
+    {
+      "absolute_error_m": 0.41752737627522407,
+      "estimated_radius_m": 23.582472623724776,
+      "fit_status": "ok",
+      "hairpin_id": "H07",
+      "target_median_error_m": 2.0,
+      "true_radius_m": 24.0
+    },
+    {
+      "absolute_error_m": 0.8814856542469016,
+      "estimated_radius_m": 19.8814856542469,
+      "fit_status": "ok",
+      "hairpin_id": "H08",
+      "target_median_error_m": 2.0,
+      "true_radius_m": 19.0
+    },
+    {
+      "absolute_error_m": 1.072668615108011,
+      "estimated_radius_m": 19.07266861510801,
+      "fit_status": "ok",
+      "hairpin_id": "H01",
+      "target_median_error_m": 3.0,
+      "true_radius_m": 18.0
+    },
+    {
+      "absolute_error_m": 1.2202446437269359,
+      "estimated_radius_m": 20.779755356273064,
+      "fit_status": "ok",
+      "hairpin_id": "H02",
+      "target_median_error_m": 3.0,
+      "true_radius_m": 22.0
+    },
+    {
+      "absolute_error_m": 1.4117688182955774,
+      "estimated_radius_m": 16.411768818295577,
+      "fit_status": "ok",
+      "hairpin_id": "H03",
+      "target_median_error_m": 3.0,
+      "true_radius_m": 15.0
+    },
+    {
+      "absolute_error_m": 0.2326847530659002,
+      "estimated_radius_m": 25.2326847530659,
+      "fit_status": "ok",
+      "hairpin_id": "H04",
+      "target_median_error_m": 3.0,
+      "true_radius_m": 25.0
+    },
+    {
+      "absolute_error_m": 0.5814598373544193,
+      "estimated_radius_m": 19.41854016264558,
+      "fit_status": "ok",
+      "hairpin_id": "H05",
+      "target_median_error_m": 3.0,
+      "true_radius_m": 20.0
+    },
+    {
+      "absolute_error_m": 1.853005189886284,
+      "estimated_radius_m": 15.146994810113716,
+      "fit_status": "ok",
+      "hairpin_id": "H06",
+      "target_median_error_m": 3.0,
+      "true_radius_m": 17.0
+    },
+    {
+      "absolute_error_m": 0.7713129741588567,
+      "estimated_radius_m": 23.228687025841143,
+      "fit_status": "ok",
+      "hairpin_id": "H07",
+      "target_median_error_m": 3.0,
+      "true_radius_m": 24.0
+    },
+    {
+      "absolute_error_m": 1.2523721871112912,
+      "estimated_radius_m": 20.25237218711129,
+      "fit_status": "ok",
+      "hairpin_id": "H08",
+      "target_median_error_m": 3.0,
+      "true_radius_m": 19.0
+    }
+  ],
+  "metadata": {
+    "external_api": false,
+    "noise_level_meaning": "target median radial position error in metres",
+    "noise_model": "independent isotropic Gaussian offsets; no clipping or smoothing",
+    "radius_estimator": "unweighted algebraic circle fit; all hairpin samples retained",
+    "seed": 2027,
+    "status": "[SIMULATED]",
+    "synthetic": true
+  },
+  "metrics": [
+    {
+      "failed_fits": 0,
+      "measured_position_error_median_m": 0.0,
+      "measured_position_error_p90_m": 0.0,
+      "radius_error_median_m": 8.881784197001252e-16,
+      "radius_error_p90_m": 5.6843418860808e-15,
+      "successful_fits": 8,
+      "target_median_error_m": 0.0
+    },
+    {
+      "failed_fits": 0,
+      "measured_position_error_median_m": 0.9330755305378984,
+      "measured_position_error_p90_m": 1.7983354797599886,
+      "radius_error_median_m": 0.4405130907546857,
+      "radius_error_p90_m": 0.6476422346697053,
+      "successful_fits": 8,
+      "target_median_error_m": 1.0
+    },
+    {
+      "failed_fits": 0,
+      "measured_position_error_median_m": 1.8661510610757968,
+      "measured_position_error_p90_m": 3.5966709595199773,
+      "radius_error_median_m": 0.885663045117143,
+      "radius_error_p90_m": 1.0926310200212288,
+      "successful_fits": 8,
+      "target_median_error_m": 2.0
+    },
+    {
+      "failed_fits": 0,
+      "measured_position_error_median_m": 2.799226591613695,
+      "measured_position_error_p90_m": 5.395006439279966,
+      "radius_error_median_m": 1.1464566294174734,
+      "radius_error_p90_m": 1.5441397297727892,
+      "successful_fits": 8,
+      "target_median_error_m": 3.0
+    }
+  ]
+}
